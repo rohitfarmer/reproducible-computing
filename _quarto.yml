@@ -1,0 +1,63 @@
+project:
+  type: book
+  output-dir: docs
+  resources:
+    - CNAME
+    - .nojekyll
+
+book:
+  title: "Reproducible Computing: Virtual Environments, Containers, and Virtual Machines"
+  #description: "An elegant, image-rich postcard book—stories from friends and from Rohit's own wanderings."
+  author: "Rohit Farmer"
+  date: today
+  site-url: https://reproduciblecomputing.rohitfarmer.com
+  downloads: [epub]
+  page-navigation: true
+  back-to-top-navigation: true
+  reader-mode: false
+  sidebar:
+    style: "floating"
+  page-footer:
+    center: |
+      &copy; 2026 Rohit Farmer. Content licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a>.
+  
+  cover-image: images/cover.webp
+  cover-image-alt: |
+    Book cover with fronts and backs of selected postcards placed in a grid. 
+  favicon: images/cover.webp
+
+  twitter-card: true
+  open-graph: 
+    description: ""
+  
+  chapters:
+    - index.qmd
+    #- license/index.qmd
+    #- dedication/index.qmd
+    #- introduction/index.qmd
+    - part: parts/part1/index.qmd
+      chapters:
+        - parts/part1/the-environment-problem/index.qmd  
+    #- epilog/index.qmd
+
+format:
+  html:
+    include-in-header:
+      - text: |
+          <meta name="robots" content="noindex">
+    theme:
+      - zephyr
+    fontsize: 1.2em
+    linestretch: 1.5
+    toc: false
+    number-sections: true
+    lightbox: false
+    link-external-newwindow: true
+    link-external-icon: true
+    
+  #epub:
+   # cover-image: images/cover.png
+   # toc: false
+   # number-sections: false
+
+editor: source
